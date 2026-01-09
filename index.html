@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafsa's Homework Helper Guide</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+            color: #333;
+        }
+        h1 {
+            color: #2E5090;
+            text-align: center;
+            border-bottom: 3px solid #2E5090;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2E5090;
+            margin-top: 30px;
+            border-left: 4px solid #2E5090;
+            padding-left: 12px;
+        }
+        h3 {
+            color: #444;
+            margin-top: 20px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            margin-top: -10px;
+        }
+        .summary-box {
+            background: linear-gradient(135deg, #fff3cd 0%, #ffeeba 100%);
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .summary-box h3 {
+            margin-top: 0;
+            color: #856404;
+        }
+        .answer-box {
+            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+            border: 2px solid #28a745;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .answer-box strong {
+            color: #155724;
+        }
+        .question-box {
+            background: #f8f9fa;
+            border-left: 4px solid #6c757d;
+            padding: 10px 15px;
+            margin: 10px 0;
+            font-style: italic;
+        }
+        .info-box {
+            background: linear-gradient(135deg, #e7f3ff 0%, #cce5ff 100%);
+            border: 2px solid #007bff;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .warning-box {
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+            border: 2px solid #dc3545;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .vocab-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        .vocab-table th, .vocab-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        .vocab-table th {
+            background: #e8f4f8;
+            font-weight: bold;
+            width: 120px;
+        }
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        .schedule-table th {
+            background: #2E5090;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        .schedule-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+        }
+        .schedule-table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        .break-row {
+            background: #e9ecef !important;
+            text-align: center;
+            font-style: italic;
+            color: #666;
+        }
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+        .checklist li {
+            padding: 12px 15px;
+            margin: 8px 0;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+        }
+        .checklist li::before {
+            content: "☐";
+            font-size: 1.3em;
+            margin-right: 12px;
+            color: #2E5090;
+        }
+        .fact-file-template {
+            background: white;
+            border: 2px dashed #aaa;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        .fact-file-template p {
+            border-bottom: 1px solid #ddd;
+            padding: 8px 0;
+            margin: 5px 0;
+        }
+        .fact-file-template strong {
+            display: inline-block;
+            width: 140px;
+            color: #2E5090;
+        }
+        .print-note {
+            background: #fff;
+            border: 2px solid #17a2b8;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        .print-note::before {
+            content: "🖨️ ";
+            font-size: 1.2em;
+        }
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .no-print {
+                display: none;
+            }
+            h2 {
+                page-break-before: auto;
+            }
+            .answer-box, .info-box, .summary-box {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>📚 Hafsa's Homework Helper Guide</h1>
+    <p class="subtitle">For Sunday 11th January 2026</p>
+
+    <div class="summary-box">
+        <h3>📋 QUICK SUMMARY</h3>
+        <p><strong>Due Monday 12th Jan:</strong> Reading comprehension, Maths (TTRS), Spellings, History fact file</p>
+        <p><strong>Due Friday 30th Jan:</strong> Reading River poster project (separate — just plan it on Sunday)</p>
+    </div>
+
+    <div class="print-note">
+        <strong>Print the comprehension questions sheet</strong> (separate PDF) for Hafsa to write on and stick in her book
+    </div>
+
+    <h2>📖 Part 1: Due Monday 12th January</h2>
+
+    <h2>A) Reading: Narnia Chapter 9 Comprehension</h2>
+    <p>Read Chapter 9 together, then help Hafsa complete the questions. <strong>Let her write answers in her own words.</strong></p>
+
+    <h3>Vocabulary to Discuss First</h3>
+    <table class="vocab-table">
+        <tr><th>dunce</th><td>a foolish or silly person</td></tr>
+        <tr><th>turret</th><td>a small tower on top of a building or castle</td></tr>
+        <tr><th>centaur</th><td>a mythical creature — half human, half horse</td></tr>
+        <tr><th>eerie</th><td>strange and slightly scary</td></tr>
+    </table>
+
+    <h3>Question 1 <span style="color:#666">(1 mark)</span></h3>
+    <div class="question-box">
+        "...trying to give him the cold shoulder..." What does Edmund mean by this?
+    </div>
+    <div class="answer-box">
+        <strong>✓ Model Answer:</strong><br>
+        Edmund thought his brother and sisters were ignoring him and being unfriendly towards him.<br>
+        <em>(The text actually tells us "They weren't, but he imagined it" — he was wrong!)</em>
+    </div>
+
+    <h3>Question 2 <span style="color:#666">(1 mark)</span></h3>
+    <div class="question-box">
+        "He hadn't reckoned on this." What does 'reckoned' mean?
+    </div>
+    <div class="answer-box">
+        <strong>✓ Tick: counted</strong><br>
+        <em>(In context, Edmund hadn't counted on / expected the daylight disappearing so quickly)</em>
+    </div>
+
+    <h3>Question 3 <span style="color:#666">(3 marks)</span></h3>
+    <div class="question-box">
+        Write down three challenges Edmund faces on his journey to the Witch's house.
+    </div>
+    <div class="answer-box">
+        <strong>✓ Choose any 3 from the text:</strong>
+        <ol>
+            <li>He left his coat behind at the Beavers' house and became very cold</li>
+            <li>It was getting dark and he could hardly see — "he could hardly see three feet ahead"</li>
+            <li>He kept slipping on snow and ice, with no road to follow</li>
+            <li>He was tripping over tree-trunks and sliding down steep banks</li>
+            <li>He felt lonely and afraid — "The silence and the loneliness were dreadful"</li>
+            <li>Snow kept sliding off branches onto his back</li>
+        </ol>
+    </div>
+
+    <h3>Question 4 <span style="color:#666">(3 marks)</span></h3>
+    <div class="question-box">
+        "...he thought more and more how he hated Peter." Do you think Edmund really hates Peter?
+    </div>
+    <div class="answer-box">
+        <strong>✓ Tick: maybe</strong> (this is the most thoughtful answer)<br><br>
+        <strong>Model explanation:</strong><br>
+        Edmund probably does not truly hate Peter. The text says "just as if all this had been Peter's fault" which shows Edmund is unfairly blaming Peter for his own troubles. Earlier, we also learn Edmund only imagined his siblings were ignoring him when they actually weren't. Edmund feels jealous and left out, and he is angry and cold on his difficult journey, but this is not real hatred — it is frustration and wanting someone to blame.
+    </div>
+
+    <h2>B) Maths: Times Tables Rock Stars</h2>
+    <div class="info-box">
+        <strong>Task:</strong> Complete at least 3 sessions in 'Studio' mode<br>
+        <strong>Time needed:</strong> About 15-20 minutes<br>
+        <strong>Note:</strong> No printing needed — the teacher tracks this online
+    </div>
+
+    <h2>C) Spellings: Spelling Shed</h2>
+    <div class="info-box">
+        <strong>Task:</strong> Play at least 3 games on the 'Silent letters' spelling list<br>
+        <strong>Time needed:</strong> About 10-15 minutes<br>
+        <strong>Note:</strong> No printing needed — tracked online
+    </div>
+
+    <h2>D) History: King Vortigern, Hengist and Horsa</h2>
+    <p>Hafsa needs to create a simple <strong>fact file</strong> for each person, then write a short <strong>debate paragraph</strong>.</p>
+
+    <h3>Fact File Template (copy for each person)</h3>
+    <div class="fact-file-template">
+        <p><strong>Name:</strong> _______________________</p>
+        <p><strong>When they lived:</strong> _______________________</p>
+        <p><strong>Who were they:</strong> _______________________</p>
+        <p><strong>Why important:</strong> _______________________</p>
+        <p><strong>Interesting fact:</strong> _______________________</p>
+    </div>
+
+    <h3>Quick Research Notes</h3>
+    <div class="info-box">
+        <strong>King Vortigern:</strong> A British king (around 400s AD) who is said to have invited the Saxons to help fight against enemies, but they turned against him.<br><br>
+        <strong>Hengist and Horsa:</strong> Two Saxon brothers who came to Britain. Legend says Vortigern invited them. They became powerful and their people (the Anglo-Saxons) eventually took over much of Britain.
+    </div>
+
+    <h3>Debate Paragraph (model)</h3>
+    <div class="answer-box">
+        <strong><em>Were they real people?</em></strong><br><br>
+        Some historians believe King Vortigern, Hengist and Horsa were real people because they are mentioned in very old writings and documents. However, other people think they might be legends because there is not much physical proof, and some of the stories about them seem exaggerated or magical. It is difficult to know for certain whether they were completely real, partly real, or just made-up characters to explain how the Saxons came to Britain.
+    </div>
+
+    <h2>📅 Part 2: Reading River Project</h2>
+    <div class="warning-box">
+        <strong>Due: Friday 30th January 2026</strong> — No rush, just plan it on Sunday
+    </div>
+    <div class="info-box">
+        <strong>What is it?</strong> A visual poster (max A3 size) showing everything Hafsa has read over the past month.<br><br>
+        <strong>What to include:</strong>
+        <ul>
+            <li>Drawings or pictures of book covers</li>
+            <li>Short summaries or opinions</li>
+            <li>Facts learned from anything she's read</li>
+            <li>Can include: school books, comics, magazines, websites, Newsround articles</li>
+        </ul>
+        <strong>Important:</strong> She will present it to the class!<br><br>
+        <strong>For Sunday:</strong> Just plan it — pick paper size, think of a title, list books to include.
+    </div>
+
+    <h2>⏰ Suggested Sunday Schedule</h2>
+    <table class="schedule-table">
+        <tr>
+            <th>Time</th>
+            <th>Task</th>
+            <th>Notes</th>
+        </tr>
+        <tr>
+            <td>Morning (45 min)</td>
+            <td>Reading + Comprehension</td>
+            <td>Read chapter together, then answer questions</td>
+        </tr>
+        <tr class="break-row">
+            <td colspan="3">— BREAK —</td>
+        </tr>
+        <tr>
+            <td>Midday (20 min)</td>
+            <td>Times Tables Rock Stars</td>
+            <td>3 sessions in Studio mode</td>
+        </tr>
+        <tr class="break-row">
+            <td colspan="3">— BREAK —</td>
+        </tr>
+        <tr>
+            <td>Afternoon (30 min)</td>
+            <td>History fact file</td>
+            <td>3 fact files + debate paragraph</td>
+        </tr>
+        <tr>
+            <td>Evening (15 min)</td>
+            <td>Spelling Shed</td>
+            <td>3 games on Silent letters</td>
+        </tr>
+    </table>
+
+    <h2>✅ Quick Checklist for Monday</h2>
+    <ul class="checklist">
+        <li>Reading comprehension sheet completed and stuck in book</li>
+        <li>3 sessions on TTRS (Studio mode)</li>
+        <li>3 spelling games on Spelling Shed (Silent letters)</li>
+        <li>History fact files (3 people) + debate paragraph in book</li>
+    </ul>
+
+</body>
+</html>
